@@ -1,0 +1,12 @@
+,unit,coefficient,odds_ratio,plain_meaning
+multi_seller,2+ sellers vs. one seller,1.3082,3.6996,+270.0% odds of a 1-2 star review
+cross_state,seller in another state vs. same state,0.3695,1.4471,+44.7% odds of a 1-2 star review
+n_items,per extra item,0.2732,1.3142,+31.4% odds of a 1-2 star review
+pay_debit,debit card vs. credit card,0.1077,1.1137,+11.4% odds of a 1-2 star review
+order_freight_10,per R$10 of freight,0.048,1.0492,+4.9% odds of a 1-2 star review
+pay_voucher,voucher used vs. not,0.0411,1.042,+4.2% odds of a 1-2 star review
+pay_boleto,boleto vs. credit card,0.0346,1.0352,+3.5% odds of a 1-2 star review
+installments,per extra installment,0.0192,1.0194,+1.9% odds of a 1-2 star review
+order_price_100,per R$100 of price,0.0114,1.0115,+1.1% odds of a 1-2 star review
+order_weight_kg,per kg,0.0,1.0,+0.0% odds of a 1-2 star review
+estimated_delivery_days,per extra promised day,-0.001,0.999,-0.1% odds of a 1-2 star review
