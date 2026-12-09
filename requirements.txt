@@ -3,7 +3,9 @@ numpy
 matplotlib
 seaborn
 scikit-learn
+scipy
 nbconvert
 ipykernel
 python-dotenv
 setuptools<81
+duckdb

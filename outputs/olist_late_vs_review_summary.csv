@@ -1,0 +1,8 @@
+,value
+low_review_rate_on_time,0.09
+low_review_rate_late,0.546
+difference_percentage_points,45.5
+diff_95ci_low_pp,43.2
+diff_95ci_high_pp,47.8
+rate_ratio_late_vs_on_time,6.04
+chi_square_p_value,0.0
